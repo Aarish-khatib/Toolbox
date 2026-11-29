@@ -204,7 +204,12 @@ def command_new(args: argparse.Namespace) -> int:
         if not target.is_dir():
             raise SystemExit(f"error: destination is not a directory: {target}")
 
-    tool_path = os.path.relpath(Path(__file__).resolve(), target)
+    tool_file = Path(__file__).resolve()
+    try:
+        tool_path = os.path.relpath(tool_file, target)
+    except ValueError:
+        # Windows cannot express a relative path between different drives.
+        tool_path = str(tool_file)
     files = scaffold_files(name, tool_path)
     actions: dict[str, list[str]] = {"create": [], "keep": [], "overwrite": []}
     for relative in files:
