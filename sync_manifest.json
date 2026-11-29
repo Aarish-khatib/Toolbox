@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "description": "Canonical standalone sources and their Toolbox copies.",
+  "entries": [
+    {
+      "tool": "FileTidy",
+      "source": "../FileTidy/filetidy.py",
+      "destination": "filetidy/filetidy.py"
+    },
+    {
+      "tool": "NoteIndex",
+      "source": "../NoteIndex/noteindex.py",
+      "destination": "noteindex/noteindex.py"
+    },
+    {
+      "tool": "SnapBackup",
+      "source": "../SnapBackup/snapbackup.py",
+      "destination": "snapbackup/snapbackup.py"
+    },
+    {
+      "tool": "TripDesk",
+      "source": "../TripDesk/tripdesk.py",
+      "destination": "tripdesk/tripdesk.py"
+    },
+    {
+      "tool": "VidSlice",
+      "source": "../VidSlice/vidslice.py",
+      "destination": "vidslice/vidslice.py"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Tool-generated state and databases
+noteindex/*.db
+noteindex/*.db-wal
+noteindex/*.db-shm
+noteindex/*.html
+snapbackup/configs/
+snapbackup/demo-backups/
+snapbackup/*.zip
+tripdesk/data/
+
+# Generated output
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors
+.vscode/
+.idea/
+*.swp
